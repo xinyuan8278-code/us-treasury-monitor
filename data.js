@@ -5,61 +5,33 @@ window.TREASURY_DATA = {
     "subtitle": "固收投资经理 · 每日监控仪表盘",
     "sourceName": "U.S. Department of the Treasury — Daily Treasury Par Yield Curve Rates (CMT)",
     "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
-    "generatedAt": "2026-11-30 18:16",
+    "generatedAt": "2026-12-04 21:35",
     "schedule": "每周一、周三、周五 09:30（北京时间）自动更新",
     "unit": "percent",
     "spreadUnit": "bp"
   },
   "latest": {
-    "date": "2026-11-27",
-    "y5": 4.74,
-    "y10": 4.94,
-    "y20": 5.36,
-    "spreadBp": 42,
-    "spread10_5Bp": 20,
-    "spread20_5Bp": 62,
-    "dY5Bp": 9,
-    "dY10Bp": 9,
-    "dY20Bp": 8,
-    "dSpreadBp": -1,
+    "date": "2026-12-03",
+    "y5": 4.92,
+    "y10": 5.08,
+    "y20": 5.47,
+    "spreadBp": 39,
+    "spread10_5Bp": 16,
+    "spread20_5Bp": 55,
+    "dY5Bp": 1,
+    "dY10Bp": 1,
+    "dY20Bp": 1,
+    "dSpreadBp": 0,
     "dSpread10_5Bp": 0,
-    "dSpread20_5Bp": -1,
-    "w5Y5Bp": -12,
-    "w5Y10Bp": -10,
-    "w5Y20Bp": -7,
-    "w5SpreadBp": 3,
-    "prevDate": "2026-11-25",
-    "fiveAgoDate": "2026-11-19"
+    "dSpread20_5Bp": 0,
+    "w5Y5Bp": 27,
+    "w5Y10Bp": 23,
+    "w5Y20Bp": 19,
+    "w5SpreadBp": -4,
+    "prevDate": "2026-12-02",
+    "fiveAgoDate": "2026-11-25"
   },
   "history": [
-    {
-      "date": "2026-09-01",
-      "y5": 4.55,
-      "y10": 4.79,
-      "y20": 5.27,
-      "spread": 48
-    },
-    {
-      "date": "2026-09-02",
-      "y5": 4.54,
-      "y10": 4.79,
-      "y20": 5.27,
-      "spread": 48
-    },
-    {
-      "date": "2026-09-03",
-      "y5": 4.52,
-      "y10": 4.77,
-      "y20": 5.25,
-      "spread": 48
-    },
-    {
-      "date": "2026-09-04",
-      "y5": 4.54,
-      "y10": 4.78,
-      "y20": 5.25,
-      "spread": 47
-    },
     {
       "date": "2026-09-08",
       "y5": 4.57,
@@ -451,6 +423,34 @@ window.TREASURY_DATA = {
       "y10": 4.94,
       "y20": 5.36,
       "spread": 42
+    },
+    {
+      "date": "2026-11-30",
+      "y5": 4.76,
+      "y10": 4.93,
+      "y20": 5.35,
+      "spread": 42
+    },
+    {
+      "date": "2026-12-01",
+      "y5": 4.89,
+      "y10": 5.06,
+      "y20": 5.46,
+      "spread": 40
+    },
+    {
+      "date": "2026-12-02",
+      "y5": 4.91,
+      "y10": 5.07,
+      "y20": 5.46,
+      "spread": 39
+    },
+    {
+      "date": "2026-12-03",
+      "y5": 4.92,
+      "y10": 5.08,
+      "y20": 5.47,
+      "spread": 39
     }
   ]
 };
