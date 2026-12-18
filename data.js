@@ -5,47 +5,33 @@ window.TREASURY_DATA = {
     "subtitle": "固收投资经理 · 每日监控仪表盘",
     "sourceName": "U.S. Department of the Treasury — Daily Treasury Par Yield Curve Rates (CMT)",
     "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
-    "generatedAt": "2026-12-16 20:43",
+    "generatedAt": "2026-12-18 14:57",
     "schedule": "每周一、周三、周五 09:30（北京时间）自动更新",
     "unit": "percent",
     "spreadUnit": "bp"
   },
   "latest": {
-    "date": "2026-12-15",
-    "y5": 4.66,
-    "y10": 4.84,
-    "y20": 5.27,
-    "spreadBp": 43,
-    "spread10_5Bp": 18,
-    "spread20_5Bp": 61,
-    "dY5Bp": -4,
-    "dY10Bp": -2,
-    "dY20Bp": -1,
-    "dSpreadBp": 1,
-    "dSpread10_5Bp": 2,
-    "dSpread20_5Bp": 3,
-    "w5Y5Bp": -19,
-    "w5Y10Bp": -17,
-    "w5Y20Bp": -15,
-    "w5SpreadBp": 2,
-    "prevDate": "2026-12-14",
-    "fiveAgoDate": "2026-12-08"
+    "date": "2026-12-17",
+    "y5": 4.82,
+    "y10": 4.99,
+    "y20": 5.41,
+    "spreadBp": 42,
+    "spread10_5Bp": 17,
+    "spread20_5Bp": 59,
+    "dY5Bp": 9,
+    "dY10Bp": 9,
+    "dY20Bp": 8,
+    "dSpreadBp": -1,
+    "dSpread10_5Bp": 0,
+    "dSpread20_5Bp": -1,
+    "w5Y5Bp": 4,
+    "w5Y10Bp": 6,
+    "w5Y20Bp": 6,
+    "w5SpreadBp": 0,
+    "prevDate": "2026-12-16",
+    "fiveAgoDate": "2026-12-10"
   },
   "history": [
-    {
-      "date": "2026-09-18",
-      "y5": 4.86,
-      "y10": 5.01,
-      "y20": 5.38,
-      "spread": 37
-    },
-    {
-      "date": "2026-09-21",
-      "y5": 4.83,
-      "y10": 4.96,
-      "y20": 5.33,
-      "spread": 37
-    },
     {
       "date": "2026-09-22",
       "y5": 4.83,
@@ -451,6 +437,20 @@ window.TREASURY_DATA = {
       "y10": 4.84,
       "y20": 5.27,
       "spread": 43
+    },
+    {
+      "date": "2026-12-16",
+      "y5": 4.73,
+      "y10": 4.9,
+      "y20": 5.33,
+      "spread": 43
+    },
+    {
+      "date": "2026-12-17",
+      "y5": 4.82,
+      "y10": 4.99,
+      "y20": 5.41,
+      "spread": 42
     }
   ]
 };
