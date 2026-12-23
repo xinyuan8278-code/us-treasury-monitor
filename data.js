@@ -5,47 +5,33 @@ window.TREASURY_DATA = {
     "subtitle": "固收投资经理 · 每日监控仪表盘",
     "sourceName": "U.S. Department of the Treasury — Daily Treasury Par Yield Curve Rates (CMT)",
     "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
-    "generatedAt": "2026-12-21 15:39",
+    "generatedAt": "2026-12-23 15:38",
     "schedule": "每周一、周三、周五 09:30（北京时间）自动更新",
     "unit": "percent",
     "spreadUnit": "bp"
   },
   "latest": {
-    "date": "2026-12-18",
-    "y5": 4.82,
-    "y10": 4.98,
-    "y20": 5.41,
-    "spreadBp": 43,
+    "date": "2026-12-22",
+    "y5": 4.86,
+    "y10": 5.02,
+    "y20": 5.44,
+    "spreadBp": 42,
     "spread10_5Bp": 16,
-    "spread20_5Bp": 59,
+    "spread20_5Bp": 58,
     "dY5Bp": 0,
-    "dY10Bp": -1,
+    "dY10Bp": 0,
     "dY20Bp": 0,
-    "dSpreadBp": 1,
-    "dSpread10_5Bp": -1,
+    "dSpreadBp": 0,
+    "dSpread10_5Bp": 0,
     "dSpread20_5Bp": 0,
-    "w5Y5Bp": 9,
-    "w5Y10Bp": 10,
-    "w5Y20Bp": 11,
-    "w5SpreadBp": 1,
-    "prevDate": "2026-12-17",
-    "fiveAgoDate": "2026-12-11"
+    "w5Y5Bp": 20,
+    "w5Y10Bp": 18,
+    "w5Y20Bp": 17,
+    "w5SpreadBp": -1,
+    "prevDate": "2026-12-21",
+    "fiveAgoDate": "2026-12-15"
   },
   "history": [
-    {
-      "date": "2026-09-23",
-      "y5": 4.99,
-      "y10": 5.11,
-      "y20": 5.45,
-      "spread": 34
-    },
-    {
-      "date": "2026-09-24",
-      "y5": 5.03,
-      "y10": 5.18,
-      "y20": 5.53,
-      "spread": 35
-    },
     {
       "date": "2026-09-25",
       "y5": 4.98,
@@ -451,6 +437,20 @@ window.TREASURY_DATA = {
       "y10": 4.98,
       "y20": 5.41,
       "spread": 43
+    },
+    {
+      "date": "2026-12-21",
+      "y5": 4.86,
+      "y10": 5.02,
+      "y20": 5.44,
+      "spread": 42
+    },
+    {
+      "date": "2026-12-22",
+      "y5": 4.86,
+      "y10": 5.02,
+      "y20": 5.44,
+      "spread": 42
     }
   ]
 };
